@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz IA | Adel Mcharek</title>
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">Adel</a>
+        <nav class="navigation" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <a href="formation.html">Formation</a>
+            <a href="competences.html">Compétences</a>
+            <a href="experiences.html">Expériences</a>
+            <a href="evenements.html">Événements</a>
+            <a href="projets.html">Projets</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html" aria-current="page">Quiz</a>
+            <a href="contact.html">Contact</a>
+            <a href="temoignage.html">IIT</a>
+        </nav>
+    </header>
+    <main>
+        <section class="page-section">
+            <h1 class="title">Quiz : intelligence artificielle</h1>
+            <p class="intro">10 questions, une seule bonne réponse par question. Chaque bonne réponse vaut 1 point.</p>
+            <form id="quiz-form" class="form-panel">
+                <fieldset>
+                    <legend>1. Que signifie IA ?</legend>
+                    <label class="option"><input type="radio" name="q1" value="0" required> Intelligence artificielle</label>
+                    <label class="option"><input type="radio" name="q1" value="1" required> Interface automatique</label>
+                    <label class="option"><input type="radio" name="q1" value="2" required> Internet avancé</label>
+                </fieldset>
+                <fieldset>
+                    <legend>2. Quel langage est couramment utilisé en science des données ?</legend>
+                    <label class="option"><input type="radio" name="q2" value="0" required> HTML</label>
+                    <label class="option"><input type="radio" name="q2" value="1" required> Python</label>
+                    <label class="option"><input type="radio" name="q2" value="2" required> CSS</label>
+                </fieldset>
+                <fieldset>
+                    <legend>3. Quel algorithme utilise les voisins les plus proches ?</legend>
+                    <label class="option"><input type="radio" name="q3" value="0" required> SQL</label>
+                    <label class="option"><input type="radio" name="q3" value="1" required> HTML</label>
+                    <label class="option"><input type="radio" name="q3" value="2" required> KNN</label>
+                </fieldset>
+                <fieldset>
+                    <legend>4. Quel est le rôle de la classification ?</legend>
+                    <label class="option"><input type="radio" name="q4" value="0" required> Prédire une catégorie</label>
+                    <label class="option"><input type="radio" name="q4" value="1" required> Créer une page Web</label>
+                    <label class="option"><input type="radio" name="q4" value="2" required> Compresser une image</label>
+                </fieldset>
+                <fieldset>
+                    <legend>5. La régression sert notamment à prédire…</legend>
+                    <label class="option"><input type="radio" name="q5" value="0" required> Une couleur de page</label>
+                    <label class="option"><input type="radio" name="q5" value="1" required> Une valeur numérique</label>
+                    <label class="option"><input type="radio" name="q5" value="2" required> Un mot de passe</label>
+                </fieldset>
+                <fieldset>
+                    <legend>6. Que signifie MLP ?</legend>
+                    <label class="option"><input type="radio" name="q6" value="0" required> Machine locale de programmation</label>
+                    <label class="option"><input type="radio" name="q6" value="1" required> Modèle linéaire de pages</label>
+                    <label class="option"><input type="radio" name="q6" value="2" required> Perceptron multicouche</label>
+                </fieldset>
+                <fieldset>
+                    <legend>7. À quoi sert la validation croisée ?</legend>
+                    <label class="option"><input type="radio" name="q7" value="0" required> Évaluer la capacité de généralisation d’un modèle</label>
+                    <label class="option"><input type="radio" name="q7" value="1" required> Créer un compte</label>
+                    <label class="option"><input type="radio" name="q7" value="2" required> Modifier le CSS</label>
+                </fieldset>
+                <fieldset>
+                    <legend>8. Quel langage permet d’interroger une base de données relationnelle ?</legend>
+                    <label class="option"><input type="radio" name="q8" value="0" required> CSS</label>
+                    <label class="option"><input type="radio" name="q8" value="1" required> SQL</label>
+                    <label class="option"><input type="radio" name="q8" value="2" required> HTML</label>
+                </fieldset>
+                <fieldset>
+                    <legend>9. Quel outil permet de représenter des décisions sous forme de branches ?</legend>
+                    <label class="option"><input type="radio" name="q9" value="0" required> Un formulaire HTML</label>
+                    <label class="option"><input type="radio" name="q9" value="1" required> Un fichier CSS</label>
+                    <label class="option"><input type="radio" name="q9" value="2" required> Un arbre de décision</label>
+                </fieldset>
+                <fieldset>
+                    <legend>10. Quel est le but d’un système de recommandation ?</legend>
+                    <label class="option"><input type="radio" name="q10" value="0" required> Proposer des éléments pertinents</label>
+                    <label class="option"><input type="radio" name="q10" value="1" required> Supprimer toutes les données</label>
+                    <label class="option"><input type="radio" name="q10" value="2" required> Dessiner une icône</label>
+                </fieldset>
+                <button type="submit" class="main-btn">Valider mes réponses</button>
+                <button type="reset" class="secondary-btn">Recommencer</button>
+            </form>
+            <section id="resultat" class="form-panel" hidden aria-live="polite">
+                <h2 id="score"></h2>
+                <h3>Correction des 10 questions</h3>
+                <ol id="correction"></ol>
+            </section>
+        </section>
+    </main>
+    <footer class="footer">
+        <p class="footer-title">Copyright &copy; 2026 <span>Adel Mcharek</span></p>
+        <div class="social-icons">
+            <a href="https://github.com/Adelmcharek" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

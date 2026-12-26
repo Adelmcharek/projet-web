@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact | Adel Mcharek</title>
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">Adel</a>
+        <nav class="navigation" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <a href="formation.html">Formation</a>
+            <a href="competences.html">Compétences</a>
+            <a href="experiences.html">Expériences</a>
+            <a href="evenements.html">Événements</a>
+            <a href="projets.html">Projets</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+            <a href="temoignage.html">IIT</a>
+        </nav>
+    </header>
+    <main>
+        <section class="page-section contact">
+            <h1 class="title">Contactez-moi</h1>
+            <p class="intro">Pour échanger sur mes projets ou mon parcours.</p>
+            <div class="detail-panel contact-details">
+                <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Zarzis, Médenine, Tunisie</p>
+                <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:adelmcharek650@gmail.com">adelmcharek650@gmail.com</a></p>
+                <p><i class="fab fa-github" aria-hidden="true"></i> <a href="https://github.com/Adelmcharek">Adelmcharek sur GitHub</a></p>
+            </div>
+            <form id="contact-form" class="form-panel">
+                <label for="nom">Nom</label>
+                <input id="nom" name="nom" type="text" required>
+                <label for="email">Adresse e-mail</label>
+                <input id="email" name="email" type="email" required>
+                <label for="sujet">Sujet</label>
+                <input id="sujet" name="sujet" type="text" required>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <button type="submit" class="main-btn">Préparer l’e-mail</button>
+                <p class="note">Le bouton ouvre votre application de messagerie avec le message prérempli. Vous devez ensuite l’envoyer vous-même. Aucun message n’est enregistré sur ce site.</p>
+                <p id="contact-status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <p class="footer-title">Copyright &copy; 2026 <span>Adel Mcharek</span></p>
+        <div class="social-icons">
+            <a href="https://github.com/Adelmcharek" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
